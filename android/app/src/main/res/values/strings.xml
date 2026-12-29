@@ -1,7 +1,0 @@
-<?xml version='1.0' encoding='utf-8'?>
-<resources>
-    <string name="app_name">الصندوق النقدي</string>
-    <string name="title_activity_main">الصندوق النقدي</string>
-    <string name="package_name">com.basha.cashbox</string>
-    <string name="custom_url_scheme">com.basha.cashbox</string>
-</resources>

@@ -1,0 +1,40 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #root { height: 100%; }
+body {
+  font-family: 'Cairo', system-ui, sans-serif;
+  @apply bg-slate-100 text-slate-900 dark:bg-slate-950 dark:text-slate-100 transition-colors duration-300;
+  -webkit-tap-highlight-color: transparent;
+  overscroll-behavior: none;
+}
+.safe-top { padding-top: env(safe-area-inset-top); }
+.safe-bottom { padding-bottom: env(safe-area-inset-bottom); }
+.inp {
+  @apply w-full rounded-2xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-slate-100 placeholder:text-slate-400 dark:placeholder:text-slate-500 px-4 py-3.5 text-base outline-none focus:border-emerald-500 focus:ring-2 focus:ring-emerald-200 dark:focus:ring-emerald-900/50 transition-colors duration-200;
+}
+.btn { @apply rounded-2xl px-4 py-3.5 font-bold text-white active:scale-95 transition; }
+.num { font-variant-numeric: tabular-nums; direction: ltr; unicode-bidi: isolate; display: inline-block; }
+@keyframes up { from { transform: translateY(100%); } to { transform: none; } }
+.sheet { animation: up .25s ease-out; }
+
+/* App background (light/dark) */
+.app-bg { background-color: #f1f5f9; }
+.dark .app-bg { background-color: #020617; }
+
+/* Dark mode adaptation for legacy light-only utility classes */
+.dark .bg-white { background-color: #0f172a; }
+.dark .bg-slate-50 { background-color: #0f172a; }
+.dark .bg-slate-100 { background-color: #1e293b; }
+.dark .bg-slate-200 { background-color: #334155; }
+.dark .bg-emerald-50 { background-color: rgba(16, 185, 129, .12); }
+.dark .bg-red-50 { background-color: rgba(239, 68, 68, .12); }
+.dark .bg-emerald-100 { background-color: rgba(16, 185, 129, .18); }
+.dark .bg-red-100 { background-color: rgba(239, 68, 68, .18); }
+.dark .text-slate-900 { color: #f1f5f9; }
+.dark .text-slate-700 { color: #cbd5e1; }
+.dark .text-slate-600 { color: #94a3b8; }
+.dark .border-slate-200 { border-color: #334155; }
+.dark .bg-slate-300 { background-color: #475569; }
+.dark .bg-white.text-slate-900 { color: #f1f5f9; }
